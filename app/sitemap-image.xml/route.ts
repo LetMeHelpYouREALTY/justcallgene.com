@@ -5,7 +5,6 @@ export async function GET() {
   // Always use canonical www HTTPS URL
   const baseUrl = 'https://www.justcallgene.com';
   const cleanUrl = baseUrl.replace(/\/$/, '');
-  const today = new Date().toISOString();
 
   // Collect images from various sources
   const imageUrls: Array<{
@@ -79,7 +78,6 @@ ${Array.from(imagesByUrl.entries())
   .map(
     ([url, images]) => `  <url>
     <loc>${url}</loc>
-    <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
 ${images

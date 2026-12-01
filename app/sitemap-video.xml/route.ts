@@ -4,7 +4,6 @@ export async function GET() {
   // Always use canonical www HTTPS URL
   const baseUrl = 'https://www.justcallgene.com';
   const cleanUrl = baseUrl.replace(/\/$/, '');
-  const today = new Date().toISOString();
 
   // Video data - matches the videos in app/media/videos/[id]/page.tsx
   const videos = [
