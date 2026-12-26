@@ -12,7 +12,8 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/_next/', '/private/'],
+        // /_next/ holds the JS and CSS Google needs to render pages; only /_next/data/ (JSON) stays blocked.
+        disallow: ['/api/', '/_next/data/', '/private/'],
       },
       // Block AI crawlers that don't follow robots.txt standards
       {
