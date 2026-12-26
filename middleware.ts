@@ -9,7 +9,17 @@ import type { NextRequest } from 'next/server';
 
 export function middleware(request: NextRequest) {
   const url = request.nextUrl.clone();
-  const hostname = request.headers.get('host') || '';
+  const hostname = (request.headers.get('host') || '').split(':')[0].toLowerCase();
+
+  // justcallchance.com builds from this repo and shows the same pages, so it
+  // sends every path to the same path on www.justcallgene.com. The vercel.json
+  // host rule did not fire on that project, so the redirect lives here too.
+  if (hostname === 'justcallchance.com' || hostname === 'www.justcallchance.com') {
+    url.protocol = 'https:';
+    url.hostname = 'www.justcallgene.com';
+    url.port = '';
+    return NextResponse.redirect(url.toString(), { status: 301 });
+  }
   
   // Canonical domain: https://www.justcallgene.com (www)
   const canonicalHost = 'www.justcallgene.com';
