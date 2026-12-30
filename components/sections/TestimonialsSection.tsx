@@ -65,16 +65,11 @@ export function TestimonialsSection() {
 
         {/* Trust Stats - Enhanced */}
         <div className="bg-gradient-to-br from-blue-50 to-primary/10 rounded-2xl p-12 border-2 border-blue-200 shadow-xl animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div className="hover:scale-105 transition-transform duration-300">
               <div className="text-5xl md:text-6xl font-bold text-transparent bg-gradient-to-r from-blue-600 to-primary bg-clip-text mb-3">98%</div>
               <div className="text-slate-800 font-semibold text-lg mb-1">Client Satisfaction</div>
               <div className="text-xs text-slate-600">Based on proven expertise</div>
-            </div>
-            <div className="hover:scale-105 transition-transform duration-300">
-              <div className="text-5xl md:text-6xl font-bold text-transparent bg-gradient-to-r from-blue-600 to-primary bg-clip-text mb-3">5.0/5</div>
-              <div className="text-slate-800 font-semibold text-lg mb-1">Average Rating</div>
-              <div className="text-xs text-slate-600">Across all platforms</div>
             </div>
             <div className="hover:scale-105 transition-transform duration-300">
               <div className="text-5xl md:text-6xl font-bold text-transparent bg-gradient-to-r from-blue-600 to-primary bg-clip-text mb-3">50+</div>

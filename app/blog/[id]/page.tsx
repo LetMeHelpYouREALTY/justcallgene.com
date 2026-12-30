@@ -77,24 +77,24 @@ const blogPosts: Record<string, {
   },
   '3': {
     id: '3',
-    title: 'Best Neighborhoods for Families in Henderson',
-    excerpt: 'A comprehensive guide to communities with nearby public schools and amenities.',
+    title: 'Henderson Neighborhoods: Parks, Trails and Amenities',
+    excerpt: 'A guide to Henderson communities by parks, trails, and amenities.',
     image: '/placeholder-blog.jpg',
     date: 'December 15, 2024',
     category: 'Communities',
-    content: `Henderson is consistently ranked as one of the best places to raise a family in Nevada. Here are the top neighborhoods for families:
+    content: `Here is how several Henderson neighborhoods compare by parks, trails, and amenities. School assignments depend on the address, so check zoning with CCSD for each home.
 
-**Green Valley**: This master-planned community offers nearby schools, numerous parks, and community amenities. The area has a strong sense of community.
+**Green Valley**: This master-planned community offers numerous parks and community amenities.
 
-**Anthem**: A premier community with luxury homes, nearby public schools, and resort-style amenities. The area features beautiful parks, trails, and recreational facilities.
+**Anthem**: A community with luxury homes and resort-style amenities. The area features parks, trails, and recreational facilities.
 
-**Seven Hills**: Known for its school district atmosphere. The community offers a variety of housing options and great amenities.
+**Seven Hills**: The community offers a variety of housing options and amenities.
 
-**MacDonald Ranch**: This newer development offers modern homes with energy-efficient features, nearby public schools, and beautiful parks.
+**MacDonald Ranch**: This development offers modern homes with energy-efficient features and parks.
 
-**Lake Las Vegas**: While known for luxury, this area also offers master-planned neighborhoods with access to the lake, golf courses, and nearby schools.
+**Lake Las Vegas**: Master-planned neighborhoods with access to the lake and golf courses.
 
-Each of these neighborhoods offers something unique, but they all share common traits: nearby schools, parks, and community amenities.`,
+Each of these neighborhoods offers something different. Compare floor plans, lot sizes, HOA fees, and commute times for the homes you are considering.`,
   },
   '4': {
     id: '4',

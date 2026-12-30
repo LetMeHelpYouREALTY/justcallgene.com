@@ -300,7 +300,7 @@ export default function MediaPage() {
               </div>
               <h3 className="text-xl font-bold text-neutral-900 mb-2">Public Schools in Orange County</h3>
               <p className="text-neutral-600">
-                Excellent educational opportunities in master-planned communities like Irvine, with nearby public schools and extensive amenities, make Orange County probate properties attractive to families. School quality significantly impacts probate property values and buyer interest throughout Orange County.
+                Master-planned communities like Irvine have nearby public schools and extensive amenities. School assignments depend on the address, so buyers should check zoning with the local school district.
               </p>
             </div>
 

@@ -58,7 +58,7 @@ export default function MarketUpdatesPage() {
       id: '5',
       title: 'Irvine Probate Real Estate Market Trends | Master-Planned Community Probate Sales',
       date: 'November 20, 2024',
-      excerpt: 'Irvine probate real estate market demonstrates strong performance with master-planned community properties attracting families and professionals. Nearby public schools and extensive amenities support probate property values.',
+      excerpt: 'Irvine probate real estate market demonstrates strong performance with master-planned community properties drawing steady buyer interest. Nearby public schools and extensive amenities support probate property values.',
       category: 'Local Market',
     },
     {

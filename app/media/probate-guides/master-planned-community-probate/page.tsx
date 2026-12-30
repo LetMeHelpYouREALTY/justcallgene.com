@@ -119,11 +119,11 @@ export default function MasterPlannedCommunityProbatePage() {
             </p>
 
             <h3 className="text-2xl font-bold text-neutral-900 mt-8 mb-4">
-              School Quality and Family Appeal
+              Nearby Schools
             </h3>
 
             <p>
-              Master-planned communities like Irvine are known for nearby public schools, which significantly support probate property values and attract family buyers. Understanding school quality and family appeal helps position master-planned community probate properties optimally for successful sales. Our probate real estate specialists understand how school quality affects probate property values and buyer interest.
+              Master-planned communities like Irvine have public schools nearby. We name the schools that serve the property in the listing and tell buyers to check zoning with the local school district, since assignments depend on the address.
             </p>
 
             <h2 className="text-3xl font-bold text-neutral-900 mt-12 mb-6">
@@ -131,7 +131,7 @@ export default function MasterPlannedCommunityProbatePage() {
             </h2>
 
             <p>
-              Marketing master-planned community probate properties requires highlighting community amenities, school quality, and planned community advantages. Our probate real estate specialists develop marketing strategies that emphasize master-planned community benefits, ensuring probate properties reach qualified buyers seeking comprehensive community features.
+              Marketing master-planned community probate properties requires highlighting community amenities, nearby schools by name, and planned community advantages. Our probate real estate specialists develop marketing strategies that emphasize master-planned community benefits, ensuring probate properties reach qualified buyers seeking comprehensive community features.
             </p>
 
             <h3 className="text-2xl font-bold text-neutral-900 mt-8 mb-4">
@@ -140,14 +140,6 @@ export default function MasterPlannedCommunityProbatePage() {
 
             <p>
               Master-planned community probate properties benefit from extensive amenities including parks, trails, community centers, and recreational facilities. Our probate real estate specialists ensure marketing materials highlight these amenities, maximizing buyer interest and probate property values.
-            </p>
-
-            <h3 className="text-2xl font-bold text-neutral-900 mt-8 mb-4">
-              Emphasizing School Quality
-            </h3>
-
-            <p>
-              School quality is a major selling point for master-planned community probate properties. Our probate real estate specialists ensure marketing strategies emphasize school quality and educational opportunities, attracting family buyers seeking quality education for their children.
             </p>
 
             <h2 className="text-3xl font-bold text-neutral-900 mt-12 mb-6">
@@ -163,7 +155,7 @@ export default function MasterPlannedCommunityProbatePage() {
             </h3>
 
             <p>
-              Accurate probate property valuation is critical for master-planned community probate sales, requiring consideration of community amenities, school quality, and planned community characteristics. Our probate real estate specialists provide comprehensive valuations that meet probate court requirements while maximizing estate values for master-planned community probate properties.
+              Accurate probate property valuation is critical for master-planned community probate sales, requiring consideration of community amenities, recent comparable sales, and planned community characteristics. Our probate real estate specialists provide comprehensive valuations that meet probate court requirements while maximizing estate values for master-planned community probate properties.
             </p>
 
             <h3 className="text-2xl font-bold text-neutral-900 mt-8 mb-4">

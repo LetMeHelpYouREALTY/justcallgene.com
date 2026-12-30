@@ -73,8 +73,8 @@ export default function BlogPage() {
     },
     {
       id: '3',
-      title: 'Best Neighborhoods for Families in Henderson',
-      excerpt: 'A comprehensive guide to communities with nearby public schools and amenities.',
+      title: 'Henderson Neighborhoods: Parks, Trails and Amenities',
+      excerpt: 'A guide to Henderson communities by parks, trails, and amenities.',
       image: '/placeholder-blog.jpg',
       date: 'December 15, 2024',
       category: 'Communities',
