@@ -4,7 +4,6 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { InternalLinks } from '@/components/ui/InternalLinks';
-import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
 import { PageSchemas } from '@/components/schema/PageSchemas';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { OCValueSection } from '@/components/sections/OCValueSection';
@@ -17,7 +16,7 @@ import { communities, accolades } from '@/lib/data';
 
 export const metadata: Metadata = {
   title: 'Orange County Probate Specialist | Gene Boyle | Expert Knowledge | Just Call Gene',
-  description: 'Orange County\'s top probate realtor. Gene Boyle brings deep probate knowledge and expertise with 12% average premium. Free valuation. (949) 776-3527',
+  description: 'Orange County probate realtor. Gene Boyle brings deep probate knowledge and expertise. Free valuation. (949) 776-3527',
   keywords: [
     'probate real estate specialist',
     'probate realtor Orange County',
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'Orange County Probate Real Estate Specialist | Gene Boyle | Just Call Gene',
-    description: 'Orange County\'s top probate realtor. Gene Boyle brings deep probate knowledge and expertise with 12% average premium. Free valuation. (949) 776-3527',
+    description: 'Orange County probate realtor. Gene Boyle brings deep probate knowledge and expertise. Free valuation. (949) 776-3527',
     url: siteConfig.url,
     siteName: siteConfig.name,
     type: 'website',
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Orange County Probate Real Estate Specialist | Gene Boyle',
-    description: 'Orange County\'s top probate realtor. 12% average premium. Free valuation. (949) 776-3527',
+    description: 'Orange County probate realtor. Free valuation. (949) 776-3527',
     images: [`${siteConfig.url}/og-image.jpg`],
   },
   alternates: {
@@ -396,9 +395,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        {/* Testimonials */}
-        <TestimonialsSection />
 
         {/* CTA Section */}
         <section className="py-16 md:py-24 bg-gradient-to-r from-primary via-primary-dark to-primary text-white">

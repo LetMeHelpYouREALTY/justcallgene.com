@@ -62,8 +62,7 @@ export function BrokerSection() {
               <div>
                 <h3 className="text-xl font-bold mb-2">The Gene Boyle Difference</h3>
                 <p className="text-blue-100">
-                  Gene brings deep knowledge of Orange County probate procedures and court requirements, 
-                  securing an average 12% premium above initial valuations. When your inherited home 
+                  Gene brings deep knowledge of Orange County probate procedures and court requirements. When your inherited home 
                   is worth $2M-$5M+, that expertise means real money.
                 </p>
               </div>
@@ -105,14 +104,6 @@ export function BrokerSection() {
               <div className="glass rounded-xl p-5 border border-blue-400/30 hover:border-blue-400/60 transition-all duration-300 hover:scale-105">
                 <div className="text-4xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">Expert</div>
                 <div className="text-sm text-blue-100/90 font-medium">Knowledge Base</div>
-              </div>
-              <div className="glass rounded-xl p-5 border border-blue-400/30 hover:border-blue-400/60 transition-all duration-300 hover:scale-105">
-                <div className="text-4xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">12%</div>
-                <div className="text-sm text-blue-100/90 font-medium">Average Premium Above Estimate</div>
-              </div>
-              <div className="glass rounded-xl p-5 border border-blue-400/30 hover:border-blue-400/60 transition-all duration-300 hover:scale-105">
-                <div className="text-4xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">98%</div>
-                <div className="text-sm text-blue-100/90 font-medium">Client Satisfaction Rate</div>
               </div>
             </div>
 

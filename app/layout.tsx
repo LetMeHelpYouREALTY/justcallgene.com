@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     default: 'Orange County Probate Specialist | Gene Boyle | Expert Knowledge',
     template: `%s | ${siteConfig.name}`,
   },
-  description: 'Orange County\'s top probate realtor. Gene Boyle brings deep probate knowledge and expertise with 12% average premium. Free valuation. (949) 776-3527',
+  description: 'Orange County probate realtor. Gene Boyle brings deep probate knowledge and expertise. Free valuation. (949) 776-3527',
   keywords: [
     'probate real estate specialist',
     'probate realtor Orange County',
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     url: siteConfig.url,
     siteName: siteConfig.name,
     title: 'Orange County Probate Real Estate Specialist | Gene Boyle | Just Call Gene',
-    description: 'Orange County\'s top probate realtor. Gene Boyle brings deep probate knowledge and expertise with 12% average premium. Free valuation. (949) 776-3527',
+    description: 'Orange County probate realtor. Gene Boyle brings deep probate knowledge and expertise. Free valuation. (949) 776-3527',
     images: [
       {
         url: `${siteConfig.url}/og-image.jpg`,
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Orange County Probate Real Estate Specialist | Gene Boyle',
-    description: 'Orange County\'s top probate realtor. 12% average premium. Free valuation. (949) 776-3527',
+    description: 'Orange County probate realtor. Free valuation. (949) 776-3527',
     images: [`${siteConfig.url}/og-image.jpg`],
   },
   alternates: {

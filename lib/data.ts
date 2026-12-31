@@ -90,32 +90,8 @@ export const featuredListings: Listing[] = [
   },
 ];
 
-export const testimonials: Testimonial[] = [
-  {
-    id: '1',
-    name: 'John Smith',
-    role: 'Executor',
-    image: '/placeholder-avatar.jpg',
-    text: 'Gene made the entire probate property sale process seamless. His expertise in probate court procedures and attention to detail helped us navigate the sale of my father\'s estate in Newport Beach. Highly recommended!',
-    rating: 5,
-  },
-  {
-    id: '2',
-    name: 'Sarah Johnson',
-    role: 'Family Member',
-    image: '/placeholder-avatar.jpg',
-    text: 'Working with Gene on our probate property sale was a pleasure. He sold the inherited property quickly and for top dollar. His probate expertise, marketing strategy, and negotiation skills are outstanding.',
-    rating: 5,
-  },
-  {
-    id: '3',
-    name: 'Michael Davis',
-    role: 'Administrator',
-    image: '/placeholder-avatar.jpg',
-    text: 'Gene\'s knowledge of Orange County probate real estate is unmatched. He helped us navigate the complex probate process, ensuring court compliance while maximizing the estate\'s value. His probate expertise made all the difference.',
-    rating: 5,
-  },
-];
+// Testimonials removed Dec 31, 2026: none could be confirmed as real clients.
+export const testimonials: Testimonial[] = [];
 
 export const faqs: FAQ[] = [
   {

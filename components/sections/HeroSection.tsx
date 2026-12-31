@@ -38,12 +38,11 @@ export function HeroSection() {
         {/* Subheading - Value-Focused - Enhanced */}
         <p className="text-xl md:text-2xl lg:text-3xl text-blue-100/90 mb-12 max-w-4xl leading-relaxed animate-fade-in-up" style={{ animationDelay: '0.1s' }}>
           Gene Boyle navigated probate estates through Orange County courts. 
-          Average result: <span className="font-bold text-blue-300 bg-blue-500/20 px-2 py-1 rounded">12% above initial valuation.</span> 
           Your home is worth more than you think.
         </p>
 
         {/* Key Guarantees - Enhanced with better spacing */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-16 max-w-4xl animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+        <div className="grid grid-cols-2 gap-4 md:gap-6 mb-16 max-w-4xl animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           <div className="glass rounded-xl p-6 border border-white/20 hover:bg-white/20 hover:scale-105 transition-all duration-300 hover:shadow-glow">
             <div className="text-4xl md:text-5xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">6-12</div>
             <div className="text-sm md:text-base text-blue-100/90 font-medium">Month Timeline</div>
@@ -51,14 +50,6 @@ export function HeroSection() {
           <div className="glass rounded-xl p-6 border border-white/20 hover:bg-white/20 hover:scale-105 transition-all duration-300 hover:shadow-glow">
             <div className="text-4xl md:text-5xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">Expert</div>
             <div className="text-sm md:text-base text-blue-100/90 font-medium">Knowledge</div>
-          </div>
-          <div className="glass rounded-xl p-6 border border-white/20 hover:bg-white/20 hover:scale-105 transition-all duration-300 hover:shadow-glow">
-            <div className="text-4xl md:text-5xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">12%</div>
-            <div className="text-sm md:text-base text-blue-100/90 font-medium">Avg Premium</div>
-          </div>
-          <div className="glass rounded-xl p-6 border border-white/20 hover:bg-white/20 hover:scale-105 transition-all duration-300 hover:shadow-glow">
-            <div className="text-4xl md:text-5xl font-bold text-transparent bg-gradient-to-r from-blue-300 to-primary-light bg-clip-text mb-2">98%</div>
-            <div className="text-sm md:text-base text-blue-100/90 font-medium">Satisfaction</div>
           </div>
         </div>
 

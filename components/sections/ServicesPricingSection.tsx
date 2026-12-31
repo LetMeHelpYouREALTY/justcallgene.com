@@ -53,8 +53,7 @@ export function ServicesPricingSection() {
             <div className="text-5xl mb-4">🏠</div>
             <h3 className="text-2xl font-bold text-slate-900 mb-4">Strategic Marketing & Sales</h3>
             <p className="text-slate-700 mb-6">
-              Specialized marketing to qualified luxury estate buyers. Get 12% above average market value 
-              with Gene's buyer network.
+              Specialized marketing to qualified luxury estate buyers through Gene's buyer network.
             </p>
             <ul className="space-y-2 text-sm text-slate-700">
               <li>✓ Luxury estate marketing</li>

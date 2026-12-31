@@ -52,7 +52,7 @@ export function OCValueSection() {
               OC average home price: $1.2M-$5M+. You need someone who handles luxury markets.
             </p>
             <p className="text-base text-slate-700 bg-white/60 px-4 py-3 rounded-lg">
-              <strong className="text-purple-700">Gene's Edge:</strong> Average result 12% above asking in luxury market. That's $120K-$600K extra value.
+              <strong className="text-purple-700">Gene's Edge:</strong> Deep knowledge of Orange County luxury and probate sales.
             </p>
           </div>
 
